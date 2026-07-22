@@ -245,8 +245,10 @@ func (r *standardRepositoryResource) Schema(
 			SchemaAttrNameStandardHandle: schema.StringAttribute{
 				CustomType:  customtypes.StandardRepoHandleType{},
 				Description: "The handle of the APT standard repository.",
-				MarkdownDescription: "The handle of the APT standard repository. Must be `ceph-squid-enterprise` | " +
-					"`ceph-squid-no-subscription` | `ceph-squid-test` | `enterprise` | `no-subscription` | `test`.",
+				MarkdownDescription: "The handle of the APT standard repository. Must be " +
+					"`ceph-squid-enterprise` | `ceph-squid-no-subscription` | `ceph-squid-test` | " +
+					"`ceph-tentacle-enterprise` | `ceph-tentacle-no-subscription` | `ceph-tentacle-test` | " +
+					"`enterprise` | `no-subscription` | `test`.",
 				PlanModifiers: []planmodifier.String{
 					stringplanmodifier.RequiresReplace(),
 				},

@@ -34,6 +34,9 @@ var (
 	// CephVersionNameSquid is the name for the "Squid" Ceph major version.
 	CephVersionNameSquid = CephVersionName{"squid"}
 
+	// CephVersionNameTentacle is the name for the "Tentacle" Ceph major version.
+	CephVersionNameTentacle = CephVersionName{"tentacle"}
+
 	// CephVersionNameUnknown is the name for an unknown Ceph major version.
 	CephVersionNameUnknown = CephVersionName{"unknown"}
 )

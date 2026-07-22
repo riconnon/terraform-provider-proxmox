@@ -33,6 +33,10 @@ func TestParseCephVersionName(t *testing.T) {
 			input:    "squid",
 			expected: CephVersionNameSquid,
 		},
+		"tentacle": {
+			input:    "tentacle",
+			expected: CephVersionNameTentacle,
+		},
 		"invalid": {
 			input:       "invalid",
 			expectError: true,
@@ -82,6 +86,10 @@ func TestCephVersionNameString(t *testing.T) {
 			version:  CephVersionNameSquid,
 			expected: "squid",
 		},
+		"tentacle": {
+			version:  CephVersionNameTentacle,
+			expected: "tentacle",
+		},
 		"unknown": {
 			version:  CephVersionNameUnknown,
 			expected: "unknown",
@@ -116,6 +124,10 @@ func TestCephVersionNameMarshalJSON(t *testing.T) {
 		"squid": {
 			version:  CephVersionNameSquid,
 			expected: `"squid"`,
+		},
+		"tentacle": {
+			version:  CephVersionNameTentacle,
+			expected: `"tentacle"`,
 		},
 		"unknown": {
 			version:  CephVersionNameUnknown,
@@ -153,6 +165,10 @@ func TestCephVersionNameUnmarshalJSON(t *testing.T) {
 		"squid": {
 			input:    `"squid"`,
 			expected: CephVersionNameSquid,
+		},
+		"tentacle": {
+			input:    `"tentacle"`,
+			expected: CephVersionNameTentacle,
 		},
 		"invalid": {
 			input:       `"invalid"`,
